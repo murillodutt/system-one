@@ -1,0 +1,8 @@
+interface:
+  display_name: "System One Engineering"
+  short_description: "Author and validate System 1 decision cases"
+  icon_small: "./assets/logo.svg"
+  brand_color: "#D5FF04"
+  default_prompt: "Use $system-one-engineering to turn an observed decision failure into a testable case family."
+policy:
+  allow_implicit_invocation: true

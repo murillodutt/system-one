@@ -1,0 +1,90 @@
+# Release List
+
+Source cycles for the `system-one` plugin and its `system-one-engineering` skill. Publication and behavioral qualification are assessed separately.
+
+## 0.3.3 — Closed on 2026-12-01
+
+Opened on 2026-12-01 to make the catalog installable from a public Git repository. The skill's description, steps and references did not change.
+
+- NEW: The package carries the MIT License, in the catalog and in the plugin folder, and both manifests state the author, the license and the repository.
+- NEW: The catalog is laid out as the root of the public repository `https://github.com/murillodutt/system-one`, which both hosts add by `murillodutt/system-one`.
+- IMPROVED: The READMEs give the public installation commands first, keep the local path as an alternative and tell users to install by the full identifier `system-one@system-one-catalog`, because another public plugin shares the name `system-one`.
+
+## 0.3.2 — Closed on 2026-12-01
+
+Opened on 2026-12-01 to fix how the references cite their sources, after each cited source was read again in full.
+
+- FIXED: The case design reference no longer credits Nimble's pilot file with mechanics it does not hold. It now cites the pilot, the scaled pipeline and the curation notes for what each contains, and says which rules are this skill's own because Nimble does the opposite: it drops a family whose label does not change, trains on the deletion variants in its pilot and publishes the certificate beside the state.
+- FIXED: The AnyS1 note no longer says the code diverges from the paper in three places. It states that the snapshot has no execution, verifier, split, evaluation or test code, separates the missing "none of the above" option from the invented generic options, and adds two facts: a reversal leaves the middle option of an odd set in place, and the parser turns a malformed teacher answer into an option.
+- IMPROVED: The first-option default is cited at the compiler template that produces it, not only at one generated example.
+- IMPROVED: Passages that follow the upstream System One skill now cite the file they follow where they stand, and the references say which parts are this skill's own, such as the valid-equivalent reviewer answer and the three-way split of `unknown`, abstention and execution failure.
+
+Outside the package, the eval runner compares arms by case next to the comparison by grader, checks the judge's returned model against the pinned judge, lists what a round is missing and exits 1 on `report --require-complete`, and `verify` flags another skill named `system-one`. The existing tests pass unchanged, and eight new tests cover these runner checks. The plugin and the catalog pass `claude plugin validate` with only the admitted warnings. The references' text changed, and behavior was not measured. The hosts still have 0.3.1 installed.
+
+## 0.3.1 — Closed on 2026-12-01
+
+Opened on 2026-12-01 to fix the findings of a review of 0.3.0.
+
+- IMPROVED: The skill reads the project's System 1 profile before its first step, not after the steps, and defines student, teacher, readers and custody, which the references use.
+- IMPROVED: Step 6 points to the offline split auditor before a split is admitted. Its reference states that partitions and identities are compared exactly and that each row carries one source and one family.
+- FIXED: The review and measurement reference no longer speaks of a v0.1 workflow or of two authoring arms that only the originating project defined.
+- FIXED: The split auditor reports a blank line or an over-deep JSON row as an invalid manifest (exit 2), instead of a misleading key error or a crash with exit 1, the code for overlap. It accepts a UTF-8 byte order mark and names the reason when a manifest has fewer than two partitions.
+- FIXED: The closed entries of this list no longer carry file paths of the originating project.
+- FIXED: The package folder no longer holds `.DS_Store` files, so `claude plugin validate` shows only the admitted warnings.
+
+Outside the package, the eval runner's `verify` now flags a skill listed under a plugin-qualified name, such as an installed `system-one:system-one-engineering`, and `report` takes the targeted graders from the freeze. New automated tests in `tests/` cover the auditor and the runner with the standard library and no model call. The plugin and the catalog pass `claude plugin validate` with only the admitted warnings. The skill's text changed, and its behavior was not measured: a fair blind round against 0.2.0 first needs new versions of the four cases that assume the LAYA profile, and a case for reading a named profile, with calibration that calls the judge. The hosts still have 0.3.0 installed.
+
+## 0.3.0 — Closed on 2026-12-01
+
+Opened on 2026-12-01 to give the skill its own repository and plugin. The method is that of 0.2.0; what changes is the packaging and the removal of the bundled LAYA profile.
+
+- NEW: The skill ships as the `system-one` plugin for Claude Code and Codex, with the local catalog `system-one-catalog`, both manifests and the System One logo. Invoke it with `/system-one:system-one-engineering` in Claude Code or `$system-one-engineering` in Codex, or let the host choose it from the description.
+- IMPROVED: The skill reads the System 1 profile a project names for its own model, contract, or consumer, and applies it only to that project. Without one, it takes labels, decision heads, and gates from the project's contract.
+- IMPROVED: The LAYA profile for James/Belt left the package. The mini-brain-jev project, which owns that contract, its paths, and its gates, now keeps it as a project document and names it in its agent instructions. The references no longer mention LAYA.
+- IMPROVED: Codex can choose the skill implicitly, and its interface shows the logo and brand color.
+
+The plugin and the catalog pass `claude plugin validate` with only the admitted warnings (missing author and license, and the catalog's `policy` field), and Codex lists the skill folder with its description. The plugin was not installed in either host, and its behavior was not measured again; the measured behavior is that of 0.2.0.
+
+## 0.2.0 — Closed on 2026-12-01
+
+Opened on 2026-11-30.
+
+- NEW: Qualify authoring before scaling: challenge the reviewer with supported, contradicted, and not-demonstrated answers, without changing the student's label set.
+- NEW: Separate question-only and state-only contrasts; track independent families, states, judgments, requests, repetitions, and omitted units separately.
+- IMPROVED: Distinguish reading a claim from verifying its effect. An unresolved deterministic check must not select a default option, and a missing required control cannot pass through an aggregate score.
+- IMPROVED: Compare authoring workflows on matched briefs with blind outcome review and keep a challenge sample separate from ordinary coverage.
+- FIXED: The LAYA profile no longer assumes a confidence threshold. R picks the highest-probability option per head, and the James policy receives only the 16 choices.
+- FIXED: Question-only contrasts are limited to readers that receive the question. For the A0, which reads only the state, every decision change is a state change.
+- NEW: A student profile for R: what it reads, the 8,192-token limit without truncation, and why public "Laya" numbers do not apply.
+- IMPROVED: The LAYA profile defines the two authoring arms and the 21-anchor fidelity track and cites their protocols. Authors never open the DEV.
+- IMPROVED: Each head is judged by its own criterion. The `Direct_sufficiency` wording that refers to earlier answers is a candidate `contract_gap`.
+- IMPROVED: The AnyS1 source note separates the pinned code from the paper on run merging, the action prefix, and "none of the above".
+- NEW: Check a written family against its card: a planned fact vector read back from each state, decisions that must change and stay, every option reachable across the set, contrasts in both directions, and distractors that sometimes agree with the answer.
+- NEW: Separate surface from reasoning variants, and test template diversity and a cue-only baseline before counting scenarios.
+- IMPROVED: Calibrate the reviewer with a fourth answer, a valid equivalent, and name agreement metrics by their reference.
+- NEW: Before reading, scan states for authoring echoes and build the reader packet from an allowlist with an invariance canary.
+- NEW: Report complete families against their expected members, per-case discordance as a sensitivity, lineage in out-of-fold splits, and cross-fitted bias or decoding adjustments.
+- IMPROVED: Transport rules: malformed output never becomes an option, retries only for transport after reconciling unknown effects, and frozen denominators with `not_run`. Reproduce an admitted result before trusting a changed metric, and set a rewrite limit before revising rejected cases.
+- IMPROVED: Record who produced each label, count what a consensus filter discards, and check sources against their recipes before citing them.
+- IMPROVED: The description names concrete triggers and what the skill is not for; each run ends in an observable artifact or a bounded escalation.
+
+This is a local source revision. The fixes and additions above come from the P0 corrections and P1 contributions of a laboratory study kept in the originating project, reviewed in a bridge with an independent reviewer. That project keeps the snapshots `0.2.0-pre-p0` and `0.2.0-post-p0` before each step, and `0.2.0-evals-001` as the measured candidate. A blind development comparison with `0.2.0-pre-p0` (S1E-EVALS-001: 19 cases, one Codex run per arm, a Claude grader) met all 13 targeted checks against 6 for the snapshot. On the 50 regression controls both met 48, with one loss and one gain. In five repeat runs, both versions met the lost control 4 times out of 5, which reads as run variation rather than a regression. Trigger probes fired on all 10 intended requests and on 2 of 10 near misses, against 4 for the snapshot. This is a development result. It does not qualify authoring in real rounds or show an effect on the student.
+
+## 0.1.0 — Closed on 2026-11-30
+
+Opened on 2026-11-30.
+
+- NEW: Turn an observed System 1 decision failure into a design card, a minimal contrast, and an invariance control. Check which facts actually changed before claiming that a contrast isolates one factor.
+- NEW: Separate case authoring, custody, independent reading, and adjudication. Review rule gaps and fidelity to the original question separately from label agreement.
+- NEW: Evaluate a targeted correction on the focal decision and the full decision vector, including critical regressions. Keep held-out families out of design and tuning.
+- NEW: Use a separate LAYA profile tied to the canonical 16-head contract. Distinguish consent from effect readiness and inconclusive evidence from ambiguity in the rule.
+
+- NEW: Author evidence-bearing cases from a small verified simulation, record scenario and answer provenance separately, and test for premature evidence and wording shortcuts.
+- IMPROVED: Separate fixed-contract model comparisons from adapted-system comparisons and check the adapter before attributing failures to the student.
+
+- NEW: Test jointly necessary evidence with exact one-span deletions, keep fact-to-rule label certificates private, and check split overlap at the row, source, family, and state levels.
+
+- NEW: Audit supplied split metadata offline for duplicate IDs and cross-partition source, family and state overlap, without reading labels or case text.
+- IMPROVED: Separate exact rules from semantic decisions, observable verdicts from action authority, and semantic uncertainty from abstention or execution failure. Compare singleton and batched requests without conflating them with model changes.
+
+The skill structure, reference links, and LAYA contract hash were checked locally. The two authoring lots have not been used to qualify the workflow. No publication or installation outside the project was performed.

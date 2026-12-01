@@ -1,0 +1,22 @@
+{
+  "name": "system-one",
+  "version": "0.3.3",
+  "description": "Design, author and validate case families, reference labels and evaluation plans for compact System 1 decision models: observed decision failures, out-of-fold error analysis, minimal pairs and controlled contrasts, label audits, blind label review and targeted improvement with regression checks. Bundles one skill and an offline split-manifest auditor.",
+  "author": {
+    "name": "Murillo Dutt"
+  },
+  "homepage": "https://github.com/murillodutt/system-one",
+  "repository": "https://github.com/murillodutt/system-one",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "System One",
+    "shortDescription": "Author and validate System 1 decision cases",
+    "longDescription": "Turns an observed decision failure of a compact System 1 model into a design card, a case family with minimal contrasts and invariance controls, an independent label review and a measurement plan that checks the focal decision and the full decision vector for regressions. Reads the profile a project declares for its own contract and model. Includes an offline auditor for split overlap that needs no labels or raw states.",
+    "category": "Engineering",
+    "capabilities": [],
+    "brandColor": "#D5FF04",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}
