@@ -25,6 +25,7 @@ Independent plugin for engineering the cases that teach and test compact System 
         ├── assets/logo.svg
         ├── references/case-design.md · execution-grounded-cases.md
         ├── references/qualify-authoring.md · review-and-measurement.md
+        ├── references/evidence-graph.md · graph-authoring.md · case-transplant.md
         └── scripts/audit_splits.py            offline split auditor (Python 3.9+, no dependencies)
 ```
 
@@ -71,6 +72,10 @@ python3 system-one/skills/system-one-engineering/scripts/audit_splits.py manifes
 ```
 
 The manifest is private JSONL with exactly the fields `id`, `partition`, `source_id`, `source_family` and `state_sha256`, one row per case; it needs no labels or raw states. The auditor reports duplicate IDs and any source, family or state shared across partitions. Exit code 0 means no exact overlap, 1 overlap, and 2 an invalid or unreadable manifest.
+
+For competing formulations, use [graph-based case authoring](system-one/skills/system-one-engineering/references/graph-authoring.md). To resume a multi-stage investigation without repeating accepted checks, use the separate [evidence graph](system-one/skills/system-one-engineering/references/evidence-graph.md).
+
+To test a targeted repair by replacing a cohort, use [case transplant](system-one/skills/system-one-engineering/references/case-transplant.md). The method preserves the original baseline and separates the composition test from proof that the model improved.
 
 ## Project profiles
 

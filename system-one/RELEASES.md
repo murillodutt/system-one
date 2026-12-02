@@ -2,6 +2,38 @@
 
 Source cycles for the `system-one` plugin and its `system-one-engineering` skill. Publication and behavioral qualification are assessed separately.
 
+## 0.3.8 — 2026-12-02
+
+- NEW: Review guidance for a reader request that carries several states: evidence identifiers are unique across the request, or each state goes in its own request.
+- IMPROVED: The number of states per request is part of the frozen reader protocol.
+- FIXED: A citation check could confirm that an identifier exists in the judged state while the reader drew the evidence from a neighboring state that reuses the same identifier; the guidance now closes that gap.
+
+Offline structural checks only. No blind comparison ran in this cycle.
+
+## 0.3.7 — 2026-12-02
+
+- NEW: Add a portable case transplant method for targeted repair investigations, with a fictitious example.
+- IMPROVED: Track equivalent replacements separately from a new composition; select donors before scoring and measure the integrated package.
+- FIXED: A score on a replacement composition no longer stands in for evidence that a changed checkpoint improved on held-out families.
+
+Structural checks do not establish behavioral gain. No blind comparison ran in this cycle.
+
+## 0.3.6 — 2026-12-02
+
+- NEW: Graph-based case authoring compares competing formulations within the existing skill, with a fictitious worked example.
+- IMPROVED: The workflow distinguishes surface variants, semantic contrasts, and contract changes, and checks what actually reaches each model rather than assuming request fields are encoded.
+- FIXED: Consistency and confidence cannot substitute for independently reviewed evidence; optional soft targets are not assumed to exist.
+
+This cycle includes offline structural checks only. It was not measured in a blind comparison.
+
+## 0.3.5 — 2026-12-02
+
+- NEW: Grafo System One Engineer adds a resumable evidence graph inside the existing skill.
+- IMPROVED: The graph links reader competence, authorization, first-output transport, reference custody, and scoring without repeating applicable proof.
+- FIXED: The graph example makes clear why a transport canary cannot qualify semantic reading and why a replacement score cannot amend the historical baseline.
+
+Source checks do not qualify behavior. The new mode has not been measured in a blind comparison.
+
 ## 0.3.3 — Closed on 2026-12-01
 
 Opened on 2026-12-01 to make the catalog installable from a public Git repository. The skill's description, steps and references did not change.

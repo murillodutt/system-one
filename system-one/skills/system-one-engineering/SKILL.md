@@ -1,9 +1,9 @@
 ---
 name: system-one-engineering
-description: Design, author, and validate case families, reference labels, and evaluation plans for compact System 1 decision models. Use for observed decision failures, out-of-fold error analysis, minimal pairs and controlled contrasts, label audits, blind label review, and targeted improvement with regression checks. Not for correcting one disputed item after a reader disagrees, integrating or hosting a decision-model SDK or runtime, or diagnosing the environment.
+description: Design, author, and validate case families, reference labels, and evaluation plans for compact System 1 decision models. Use for observed decision failures, out-of-fold error analysis, minimal pairs and controlled contrasts, label audits, blind label review, graph-based formulation selection, controlled case transplants, and targeted improvement with regression checks. Not for correcting one disputed item after a reader disagrees, integrating or hosting a decision-model SDK or runtime, or diagnosing the environment.
 metadata:
   short-description: Author and validate System 1 decision cases
-  version: "0.3.3"
+  version: "0.3.8"
 ---
 
 # System One Engineering
@@ -11,6 +11,12 @@ metadata:
 Work on the decision the consumer needs, not on making a benchmark easier. Follow the project's contract, authorization, and admission rules. This skill does not authorize reader dispatch, external data sharing, training, or promotion. It is not for correcting or certifying one existing item after a reader disagrees (use a case-correction method such as `llm-case-correction` where available), integrating or hosting a decision-model SDK or runtime, or diagnosing the environment.
 
 Before step 1, read the project's System 1 profile when it names one for its model, contract, or consumer, usually in its agent instructions, and apply it only to that project. Without one, take labels, decision heads, and gates from the project's own contract; do not assume them or carry them over from another project.
+
+When several formulations compete for the same decision challenge, use [graph-based case authoring](references/graph-authoring.md). Keep orchestration tags outside model inputs and select by preserved meaning and independently reviewed evidence, not student scores or teacher confidence.
+
+When systematically replacing a cohort of cases to test a repair, use [case transplant](references/case-transplant.md). Keep the historical baseline and verify model improvement separately on untouched families.
+
+When a multi-stage investigation needs a resumable map of proofs, hypotheses and blockers rather than another round of the same checks, use [Grafo System One Engineer](references/evidence-graph.md) alongside the workflow below.
 
 Terms: the *student* is the compact model being trained or evaluated; a *teacher* is a model that produces reference labels; *readers* judge a state without the author key; *custody* holds what readers must not see.
 
