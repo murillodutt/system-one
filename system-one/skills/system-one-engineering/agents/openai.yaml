@@ -3,6 +3,6 @@ interface:
   short_description: "Author and validate System 1 decision cases"
   icon_small: "./assets/logo.svg"
   brand_color: "#D5FF04"
-  default_prompt: "Use $system-one-engineering to turn an observed decision failure into a testable case family. Compare competing formulations by evidence, not confidence. Preserve the baseline when testing a case transplant."
+  default_prompt: "Use $system-one-engineering to turn an observed decision failure into a case family a teacher can label and a student can learn from. Take the shortest falsifiable path and do not rerun checks that already passed. When formulations compete, pick one with the graph pipeline; build the training lot and plan the held-out confirmation."
 policy:
   allow_implicit_invocation: true

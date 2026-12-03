@@ -1,5 +1,7 @@
 # Review and measurement
 
+These checks keep a label or a score true. For new material all of them apply; after a change, rerun only those the change can affect. A check that passed stays closed while everything it was computed from still matches, as stated under [audit partitions and retain repairs](#audit-partitions-and-retain-repairs): confirm that identity, cite the result, and do not run it again for reassurance.
+
 ## Before the readers see a state
 
 - Check the structure, exact option set, opaque IDs, and source identity. Custody checks that reversing the remap and restoring order reproduces the frozen originals, or verifies canonical equivalence if serialization must change. Keep the join map and provenance private.
@@ -39,7 +41,3 @@ Use a fixed-contract track to measure model behavior under the same decision sem
 When the consumer changes a singleton call into a multi-head call, compare the same states and questions with the same model, options and adapter. Pair by state and head; record missing/extra answers, choice changes, full-vector regressions and probability drift separately. A valid response shape or transport parity is not evidence of semantic parity. If testing latency, name whether it covers the provider request or the whole consumer path including fallback.
 
 Keep three outcomes distinct: the contract label `unknown` (evidence is inconclusive), policy abstention (the answer is too risky to act on), and execution failure (no trustworthy output arrived). Calibrate an action threshold only on a separate group-held-out calibration split, freeze it, and check coverage, error among accepted decisions, and critical failures on the untouched test. If the declared risk/coverage target is not supported, report it and retain the approved routing policy; do not substitute another model's default threshold. Measure the whole route, not just the cases the small model accepted. See [request shape](https://github.com/magnus919/agent-skills/blob/13a9d2cf7fa17099b6cd2c620eb777d840d38734/system-one/references/request-shape-evaluation.md) for paired request comparisons and [selective judgment](https://github.com/magnus919/agent-skills/blob/13a9d2cf7fa17099b6cd2c620eb777d840d38734/system-one/references/selective-judgment.md) for fitting and testing a threshold; the three-outcome distinction is this skill's own.
-
-## How to mature this skill
-
-This workflow is a candidate, not an empirically validated method. Use the first blind reads to check which design lessons are supported: target fidelity, clean deltas, label agreement, coherence, and evidence or rule gaps. A comparison of existing authoring arms that differ in design and process is descriptive. To attribute improvement to this skill, prospectively compare skill-guided and ordinary authoring on equivalent new briefs with the same resource budget, blind adjudication, and predeclared quality criteria. Do not rewrite the blind protocol after seeing outcomes.

@@ -2,7 +2,7 @@
 
 <img src="system-one/assets/logo.png" alt="System One" width="48" height="48">
 
-Independent plugin for engineering the cases that teach and test compact System 1 decision models: models that read a state and return one discrete choice per decision. It turns an observed decision failure into a design card, a case family with minimal contrasts and invariance controls, an independent label review and a measurement plan with regression checks. Everything the skill uses is inside the package; it does not access the network or require another plugin.
+Independent plugin for engineering the cases that teach and test compact System 1 decision models: models that read a state and return one discrete choice per decision. It turns an observed decision failure into a design card, a case family with minimal contrasts and invariance controls, an independent label review, a training lot and a measurement plan with regression checks. Everything the skill uses is inside the package; it does not access the network or require another plugin.
 
 | Plugin | When to use | Skill |
 | --- | --- | --- |
@@ -73,7 +73,7 @@ python3 system-one/skills/system-one-engineering/scripts/audit_splits.py manifes
 
 The manifest is private JSONL with exactly the fields `id`, `partition`, `source_id`, `source_family` and `state_sha256`, one row per case; it needs no labels or raw states. The auditor reports duplicate IDs and any source, family or state shared across partitions. Exit code 0 means no exact overlap, 1 overlap, and 2 an invalid or unreadable manifest.
 
-For competing formulations, use [graph-based case authoring](system-one/skills/system-one-engineering/references/graph-authoring.md). To resume a multi-stage investigation without repeating accepted checks, use the separate [evidence graph](system-one/skills/system-one-engineering/references/evidence-graph.md).
+To pick the best of several formulations of a case and carry the winners to a training lot, use [graph-based case authoring](system-one/skills/system-one-engineering/references/graph-authoring.md). To resume a multi-stage investigation without repeating accepted checks, use the separate [evidence map](system-one/skills/system-one-engineering/references/evidence-graph.md).
 
 To test a targeted repair by replacing a cohort, use [case transplant](system-one/skills/system-one-engineering/references/case-transplant.md). The method preserves the original baseline and separates the composition test from proof that the model improved.
 

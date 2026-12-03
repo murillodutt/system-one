@@ -1,34 +1,37 @@
 # Grafo System One Engineer
 
-Use this mode when a System 1 investigation has multiple hypotheses, reader or runtime routes, or successive case compositions, and returning to the work should not require rereading the whole history. The output is a project-local dependency map and the next executable proof, not a new benchmark, approval, runtime, or autonomous dispatch system. Keep a simple case family on the ordinary workflow.
+Use this map when a System 1 investigation has several hypotheses or stages, and resuming it should not mean rereading its history or rerunning what was already shown. It is one project-local table that answers one question: which observation, run next, can change the decision? It is not a benchmark, an approval record or a runtime. A simple case family stays on the ordinary workflow.
 
-## Build the smallest useful graph
+## Keep one table of claims
 
-1. **Start from the consumer decision.** Record the observed failure and direction, the exact contract and baseline, and the acceptance condition. Point to the source; do not copy cases or private memory. Distinguish a measured model decision from readiness or another downstream decision derived by a policy.
-2. **Attach the evidence.** For each consequential claim, record the observed fact, or mark it proposed or unresolved. Attach the smallest durable source locator plus the version or digest, scope, date, result, and what changes would invalidate it. A matching digest establishes identity, not validity or authorization.
-3. **Separate lanes.** Keep case and family provenance, label/reference, reader capability, transport capture, and scoring as different nodes. Compare sibling cases only after their lineage is checked. Record approval as its own scoped dependency: person or role, data, destination, condition and expiration if relevant. One lane passing neither qualifies nor authorizes another.
-4. **Work one ready edge.** Trace prerequisites backwards from the requested outcome. Show the current blocker and nearest two or three relevant neighbors, including contradictory evidence or a superseding decision. Reuse accepted results for unchanged inputs and scope. Test only the changed link; if nothing executable is ready, name the blocking dependency and decision needed. Search the map again on resumption, rather than restarting at its first node.
-5. **Close from evidence.** Record the observed result, denominators, original receipt, scope of the claim, and what remains unresolved. Keep historical scores immutable. An adaptive repair or replacement score is diagnostic; independent improvement needs untouched, lineage-separated families.
+Write one row for each claim the requested outcome depends on. Start from the consumer decision and trace its prerequisites backwards.
 
-## Use stable nodes and directed edges
+| Column | Content |
+|---|---|
+| Claim | One statement that can be true or false, such as "the reference for family F is settled" |
+| Requires | The claims that must hold before this one can be tested |
+| Status | Open, shown, refuted, or blocked with the missing input named. A row becomes shown only when the observation that could refute it ran at the claim's full scope and did not; a partial check or an incomplete run leaves it open |
+| Evidence | Where the observation is kept, its version or digest, its scope and its denominators |
+| Refuter | The cheapest observation that would prove the claim wrong |
 
-Use any project-owned format that can keep stable IDs and source locators. A small table is enough. Use the smallest relevant subset of these node kinds: objective, case family, decision, hypothesis, proof, approval, artifact, attempt, and score. Use `requires` for an obligation, `measured_by` for an observation, `supports` or `refutes` for evidence, `derived_from` for lineage, and `supersedes` for a newer decision or artifact. Record edge direction explicitly. A chronological link or nearby node is not evidence of cause. Reject cycles in `requires` edges; if an iterative experiment appears cyclic, create a new version of the artifact or hypothesis instead of overwriting the original.
+Keep different kinds of claim in different rows: case and family lineage, label or reference, reader capability, transport, and score. One row passing does not show another. A run that returns well-formed output shows that transport worked, not that the reader judged correctly; a matching digest shows identity, not validity. A permission the project has not granted is the missing input of a blocked row; the project's own record of it stays with the project.
 
-| Node | State | Required record |
-|---|---|---|
-| Goal or decision | Proposed, ready, blocked, complete | Consumer outcome and scope-specific criterion |
-| Proof or attempt | Not run, passed, failed, effect uncertain | Pinned inputs and rules, first output or terminal evidence, limits |
-| Approval | Pending, granted with conditions, expired, revoked | Exact scope and authority; never include secrets |
-| Artifact or score | Draft, sealed, superseded | Version or digest, source locator and dependencies |
+## Work one ready row
 
-Readers receive only their allowed packet. Keep graph branches that reveal answer keys, candidate predictions, origin IDs, intended changes, sibling relationships or other readers' votes under custody, not in the packet. Starting from a graph lookup does not widen read or write access.
+1. **Pick.** Among the open rows whose requirements are all shown, take the one with the cheapest refuter, and run it.
+2. **Record.** Write the observed result and its scope in the row. Earlier results and historical scores stay as they were.
+3. **Reuse.** A shown row holds while its inputs and scope are unchanged. When something changes, reopen only the rows that require the changed one.
+4. **Version.** A refuted claim gets a new row for the revised hypothesis; do not overwrite the old one. If two rows seem to require each other, a version is missing.
+5. **Stop.** When no row is ready, name the blocking input and who decides it. On resumption, read the table, not the history.
+
+Rows that reveal answer keys, predictions, origin IDs, intended changes, sibling relationships or other readers' votes stay in custody and out of any reader packet. A score obtained after an adaptive repair or replacement is diagnostic; independent improvement needs untouched, lineage-separated families.
 
 ## Worked example: a new composition with retained cases
 
-Suppose a frozen evaluation uses (r) retained and (n) new cases. The score `S` requires a sealed reference `R` and a first capture `C`; `C` requires `R` and the frozen composition `M`. `R` requires two independent sealed readings `A` and `B` plus source-based resolution of meaningful disagreements and rule gaps. `B` requires both reader competence and a permitted transport. Endpoint authorization is separate from the proof that the endpoint actually served the pinned model.
+A frozen evaluation mixes retained and new cases. The outcome "score S is valid" requires "reference R is settled" and "first capture C is complete". R requires two independent readings and a source-based resolution of their meaningful disagreements. One of those readings requires "reader B judges this contract competently" and "the route to B returns complete, well-formed output".
 
-- A fictitious run can pass shape, capture and restart tests while the same reader fails on semantic judgments. Record the first result as transport evidence, not admission. If a provider route cannot establish the required one-submission property, preserve the uncertain effect and do not resend; test only the changed route or qualify a different permitted reader. One client turn does not itself prove one provider submission.
-- When the predicted downstream action is wrong but the grant agrees, cross-tabulate it against the prerequisite judgment and replay the pinned composition rule *on the saved labels*. This can locate which input accounts for the discrepancy under that rule without proving that the candidate reference is correct or that the model understood the fact. Do not rerun inference merely to make that cross-tabulation.
-- Once the reference is sealed, evaluate the whole composition in one first execution. Report retained, selected-after-observation and genuinely new strata separately, even if a project combines them for its diagnostic score. Store the complete-vector count, decision counts, critical direction errors, reference status, and lineage. Never select replacement cases or edit target labels after seeing that execution to improve its reported score.
+- A fictitious run passes shape and capture tests while reader B fails semantic judgments. The route row becomes shown and the competence row refuted. The next ready row is a different qualified reader, not a second run of the same transport test.
+- The predicted downstream action is wrong although a prerequisite judgment agrees with the reference. The cheapest refuter is offline: cross-tabulate the action against the prerequisite and replay the pinned composition rule on the saved labels. That locates which input accounts for the discrepancy under that rule, with no new inference, and without proving that the reference is correct.
+- Once R is shown, evaluate the whole composition in one first execution. Report retained, selected-after-observation and new strata separately, with complete-vector counts and critical direction errors. Do not select replacement cases or edit target labels after seeing that execution.
 
-For case authorship, resume [case design](case-design.md). For packet isolation, metrics, and split auditing use [review and measurement](review-and-measurement.md). The consuming project supplies its own gates, test inputs and publication rules.
+For case authorship, resume [case design](case-design.md). For packet isolation, metrics and split auditing, use [review and measurement](review-and-measurement.md).

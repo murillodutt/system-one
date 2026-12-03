@@ -2,6 +2,22 @@
 
 Source cycles for the `system-one` plugin and its `system-one-engineering` skill. Publication and behavioral qualification are assessed separately.
 
+## 0.4.0 — 2026-12-03
+
+Opened to put the product first: the skill carries an observed failure to teacher-labeled cases, a training lot and a held-out measurement by the shortest falsifiable path, and stops an agent from repeating reviews and tests that already passed.
+
+- NEW: The entrypoint states the shortest falsifiable path: at each workflow step, name the claim the work rests on, run the cheapest observation that could refute it, advance if it survives and repair only that link if it fails. A check that cannot change the next action is not run.
+- NEW: Accepted work stays closed. A check passed when its own criterion was met; it is reopened only when something it was computed from changed or new evidence contradicts it; a rerun first states what changed; a fix reopens only the corrected link; a clean pass ends the reviewing; the same check repeated on the same inputs is treated as a loop to stop. Each accepted result leaves one line in the project's records, which is what a resumed task reads. The review and measurement reference opens with the same rule.
+- NEW: A workflow step builds the training lot from the admitted families whose permitted purpose is training: hard labels by default, whole families on one side of the split, and the split audited before use.
+- IMPROVED: Graph-based case authoring is a four-stage pipeline, root, expansion, selection and distillation, with N formulations sized by the decision head and a declared budget of formulations, teacher repetitions, minimum consistency and expansion rounds.
+- IMPROVED: Selection is Best-of-N with the cheapest check first: validation without a model call, agreement with the root's reference, then ranking by teacher consistency, with entropy as a tie-breaker. The reference is settled once per root by the label review, where 0.3.6 asked for a blind review of every candidate formulation and did not use consistency or entropy to choose. Roots of a planned contrast keep one surface form, and the ranking shapes training material only, never the held-out evaluation families.
+- IMPROVED: A held-out result without the gain sends the work to find which link failed, not to more variants of the same families, and held-out families whose errors inform the next specification become development material.
+- IMPROVED: A label is settled in one review round, and a surface variant shares its root's reference only when its facts equal the fact plan and a reading without the key returns that reference.
+- IMPROVED: Grafo System One Engineer is one table of claims with a status, the evidence and the cheapest refuter, worked one ready row at a time. Case transplant states its hypothesis and refuter first and runs the whole composition once.
+- FIXED: The evidence map no longer keeps node and edge vocabularies or an approval lifecycle, and the transplant no longer lists what a manifest binds; a permission the project has not granted is the missing input of a blocked row. Two passages that told the reader how to qualify this skill itself left the references.
+
+This cycle changes the description, the steps and the references. Offline structural checks and one review of the diff by a reader that did not write it; no blind comparison ran, so the behavior of 0.4.0 is not measured. The Best-of-N stage layout follows an unpublished design from another team, received without measurements.
+
 ## 0.3.8 — 2026-12-02
 
 - NEW: Review guidance for a reader request that carries several states: evidence identifiers are unique across the request, or each state goes in its own request.
