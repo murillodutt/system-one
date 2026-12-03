@@ -1,6 +1,6 @@
 # System One — plugin for Claude Code and Codex
 
-<img src="system-one/assets/logo.png" alt="System One" width="48" height="48">
+<img src="system-one/assets/diagram.webp" alt="Grafo System One: the authoring pipeline from a root request through graph expansion and Best-of-N selection to distillation">
 
 Independent plugin for engineering the cases that teach and test compact System 1 decision models: models that read a state and return one discrete choice per decision. It turns an observed decision failure into a design card, a case family with minimal contrasts and invariance controls, an independent label review, a training lot and a measurement plan with regression checks. Everything the skill uses is inside the package; it does not access the network or require another plugin.
 
@@ -20,6 +20,7 @@ Changes by version: [RELEASES.md](system-one/RELEASES.md).
     ├── .claude-plugin/plugin.json             Claude manifest
     ├── .codex-plugin/plugin.json              Codex manifest (logo and icon)
     ├── assets/logo.png · logo.svg             logo
+    ├── assets/diagram.webp                    pipeline diagram shown in this README
     ├── LICENSE · README.md · RELEASES.md
     └── skills/system-one-engineering/         one skill for both hosts
         ├── SKILL.md

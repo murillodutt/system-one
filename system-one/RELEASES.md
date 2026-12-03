@@ -2,6 +2,12 @@
 
 Source cycles for the `system-one` plugin and its `system-one-engineering` skill. Publication and behavioral qualification are assessed separately.
 
+## 0.4.2 — 2026-12-03
+
+- NEW: The package carries `assets/diagram.webp`, an illustration of the graph-based authoring pipeline in its four stages, and the catalog README shows it in place of the logo. The logo files stay for the manifests.
+
+The skill, its steps and its references are unchanged. The diagram illustrates the concept; where its wording differs from the references, such as soft-label distillation into a named encoder, the references govern: hard labels by default, and the student model is the consuming project's choice.
+
 ## 0.4.1 — 2026-12-03
 
 Opened after reading what users and maintainers of eleven related projects wrote in their public GitHub issues and discussions. Most of what they report is already answered by a rule of the skill; this cycle adds the guards that were missing where a teacher is called repeatedly and where a trained student is compared.

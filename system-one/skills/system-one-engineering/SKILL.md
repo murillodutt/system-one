@@ -3,7 +3,7 @@ name: system-one-engineering
 description: Design, author, and validate case families, reference labels, and evaluation plans for compact System 1 decision models. Use for observed decision failures, out-of-fold error analysis, minimal pairs and controlled contrasts, label audits, blind label review, graph-based formulation selection, teacher-labeled training sets for distillation, controlled case transplants, and targeted improvement with regression checks. Not for correcting one disputed item after a reader disagrees, integrating or hosting a decision-model SDK or runtime, or diagnosing the environment.
 metadata:
   short-description: Author and validate System 1 decision cases
-  version: "0.4.1"
+  version: "0.4.2"
 ---
 
 # System One Engineering
