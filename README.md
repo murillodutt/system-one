@@ -4,6 +4,8 @@
 
 Independent plugin for engineering the cases that teach and test compact System 1 decision models: models that read a state and return one discrete choice per decision. It turns an observed decision failure into a design card, a case family with minimal contrasts and invariance controls, an independent label review, a training lot and a measurement plan with regression checks. Everything the skill uses is inside the package; it does not access the network or require another plugin.
 
+Changes by version: [RELEASES.md](system-one/RELEASES.md).
+
 | Plugin | When to use | Skill |
 | --- | --- | --- |
 | `system-one` | Author, audit and measure cases and labels for a System 1 decision model | [system-one-engineering](system-one/skills/system-one-engineering/SKILL.md) |
