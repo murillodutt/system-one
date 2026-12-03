@@ -2,6 +2,25 @@
 
 Source cycles for the `system-one` plugin and its `system-one-engineering` skill. Publication and behavioral qualification are assessed separately.
 
+## 0.4.1 — 2026-12-03
+
+Opened after reading what users and maintainers of eleven related projects wrote in their public GitHub issues and discussions. Most of what they report is already answered by a rule of the skill; this cycle adds the guards that were missing where a teacher is called repeatedly and where a trained student is compared.
+
+- NEW: Before a reader or teacher route is trusted, one request is read as it was actually sent, with its reply: the instructions and option set that arrived, the model that answered, the decoding settings and the output limit. It is repeated only when the renderer, the client software or its version, or the settings change.
+- NEW: A model comparison pins each model by the weights loaded, every component of a composite student included, and by its starting checkpoint, and measures a trained candidate as saved and reloaded. A gain no larger than the spread between repeated training runs of one recipe is not established; the spread is reported where the project authorizes the runs, or stated as unknown.
+- NEW: The training link has cheap checks before a held-out run: the targets the trainer built equal the lot's labels on a sample, the loss is finite, and the student returns the lot's label on a few lot items and not a constant or near-uniform output.
+- NEW: The training lot is counted by reference class of each head against the coverage plan, and states the teacher labels for training, including ones that began unlabeled, are audited as training material.
+- IMPROVED: In the Best-of-N selection a repetition is a call that reached the teacher, with any response cache turned off for these calls; consistency is counted over the declared number of repetitions; and a repetition that is missing, empty, cut off by the output limit, refused or outside the option set is an execution failure, kept in the record and the denominator and never a vote.
+- IMPROVED: Before aggregating, as many outputs as requests are confirmed, each output is joined to its state by an identifier the request carried and never by position, and each parsed answer is checked against its raw output.
+- IMPROVED: The input budget is counted on the tokenized input each consumer receives, and the serialized-input check is repeated when the version of the software that builds the request changes.
+- IMPROVED: After a failed confirmation, a reduced-lot training run on development material is named as a cheap test of whether more families of the same kind would help.
+- IMPROVED: A blind comparison of two authoring workflows randomizes the order of the arms and reports a ceiling, not equivalence, when both arms meet every criterion on nearly every brief.
+- IMPROVED: A metric declares its averaging; the deterministic scan of a state also looks for a model's own remarks about its rewrite; a field name joins the cues that can be tested; and a new timestamp or run identifier does not make the inputs of a repeated check new.
+- FIXED: A teacher was taken as deterministic, with one repetition, on a declared temperature value; it is now established from two identical calls that reached the teacher and agreed.
+- FIXED: A variant could be refuted as changing the meaning because of replies that never were answers; only valid answers refute a variant now, and one that loses repetitions to execution failures is held until the named cause is repaired.
+
+This cycle changes the steps and the references; the description is unchanged. Offline structural checks only; no blind comparison ran, so the behavior of 0.4.1 is not measured. The added guards answer failures reported for other tools, under their versions and setups, and are adopted as hypotheses.
+
 ## 0.4.0 — 2026-12-03
 
 Opened to put the product first: the skill carries an observed failure to teacher-labeled cases, a training lot and a held-out measurement by the shortest falsifiable path, and stops an agent from repeating reviews and tests that already passed.
