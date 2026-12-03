@@ -1,16 +1,16 @@
 ---
 name: system-one-engineering
-description: Design, author, and validate case families, reference labels, and evaluation plans for compact System 1 decision models. Use for observed decision failures, out-of-fold error analysis, minimal pairs and controlled contrasts, label audits, blind label review, graph-based formulation selection, teacher-labeled training sets for distillation, controlled case transplants, and targeted improvement with regression checks. Not for correcting one disputed item after a reader disagrees, integrating or hosting a decision-model SDK or runtime, or diagnosing the environment.
+description: Design, author, and validate case families, reference labels, and evaluation plans for compact System 1 decision models. Use for new decision contracts, observed decision failures, out-of-fold error analysis, minimal pairs and controlled contrasts, label audits, blind label review, graph-based formulation selection, teacher-labeled training sets for distillation, controlled case transplants, and targeted improvement with regression checks. Not for correcting one disputed item after a reader disagrees, integrating or hosting a decision-model SDK or runtime, or diagnosing the environment.
 metadata:
   short-description: Author and validate System 1 decision cases
-  version: "0.4.2"
+  version: "0.4.5"
 ---
 
 # System One Engineering
 
 The product of this work is a student that decides better where its consumer needs it: cases a System 2 teacher labels reliably, a training lot built from them, and a held-out measurement that shows the gain. Work on the decision the consumer needs, not on making a benchmark easier. Reviews, records and checks exist only to keep that result true. Follow the project's contract and its own rules for admission, reader and teacher calls, data sharing, training, and promotion; this skill grants none of them. It is not for correcting or certifying one existing item after a reader disagrees (use a case-correction method such as `llm-case-correction` where available), integrating or hosting a decision-model SDK or runtime, or diagnosing the environment.
 
-Before step 1, read the project's System 1 profile when it names one for its model, contract, or consumer, usually in its agent instructions, and apply it only to that project. Without one, take labels, decision heads, and gates from the project's own contract; do not assume them or carry them over from another project.
+Before step 1, read the project's System 1 profile when it names one for its model, contract, or consumer, usually in its agent instructions, and apply it only to that project. Without one, take labels, decision heads, and gates from the project's own contract; do not assume them or carry them over from another project. For a new model, new head or material unresolved contract change, use [decision intake](references/decision-intake.md) to settle the consumer action, evidence and boundaries in the first spec or PR before authoring. Skip intake where the existing contract already settles the questions.
 
 Terms: the *student* is the compact System 1 model being trained or evaluated; a *teacher* is the slower reasoning model, the System 2, that produces reference labels; *readers* judge a state without the author key; *custody* holds what readers must not see.
 
@@ -47,6 +47,6 @@ A review or test that passed is finished. The urge to run it again for reassuran
 
 ## Routes for specific situations
 
-- **Several formulations of one case compete and the teacher's label depends on which one is used.** Use [graph-based case authoring](references/graph-authoring.md), the Best-of-N pipeline from a root request to the training lot. Keep orchestration tags outside model inputs. A formulation is ranked by teacher consistency, counted over repetitions that reached the teacher, only after it agrees with a reference fixed beforehand, never by student scores.
+- **Several formulations of one case compete and the teacher's label depends on which one is used.** Use [graph-based case authoring](references/graph-authoring.md), the Best-of-N pipeline from a root request to the training lot. Keep orchestration tags outside model inputs. A formulation is ranked by teacher consistency, counted over repetitions that reached the teacher, only after it agrees with a reference fixed beforehand, never by student scores. No choice in it, in a root, a variant, a winner or a held-out family, is made by a random draw, a seed or position in a list.
 - **Replacing a bounded cohort of cases would test a repair hypothesis.** Use [case transplant](references/case-transplant.md). Keep the historical baseline and verify model improvement separately on untouched families.
 - **A long investigation is being resumed and the next move is unclear.** Use [Grafo System One Engineer](references/evidence-graph.md), an evidence map in one table that names the next observation able to change the decision.

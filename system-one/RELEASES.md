@@ -2,6 +2,31 @@
 
 Source cycles for the `system-one` plugin and its `system-one-engineering` skill. Publication and behavioral qualification are assessed separately.
 
+## 0.4.5 — 2026-12-03
+
+- NEW: Graph-based case authoring forbids chance in every choice: no random draw, seed or position in a list settles a root's open choices, a variant, a winner or a held-out family, and a choice with no stated reason is recorded as unresolved.
+- NEW: Held-out families follow a coverage plan written before training, and when a round changes one link the held-out cases of that link are counted before training against the declared comparison.
+- IMPROVED: Each variant row states the reading risk its surface change tests, and a variant that only fills a slot does not count toward N. The planned roots are counted by reference class before the label review.
+- FIXED: A tie in the ranking no longer advances a variant by order. The root's own formulation is kept and recorded as not selected, the root is held when its own formulation is not among the tied survivors, and the roots on which the ranking did not discriminate are counted in the report.
+
+These rules answer observations from three rounds of one project; they are not measured in a blind comparison, and behavioral qualification is separate. The ranking criteria that would discriminate where teacher consistency saturates are not part of this cycle.
+
+## 0.4.4 — 2026-12-03
+
+- NEW: Decision intake for a new head, new model or unsettled contract, producing a short first specification and one discriminating case family.
+- IMPROVED: The interview separates evidence absence from refutation and unresolved policy, distinguishes derived outputs from learned heads, and skips questions already answered by the project.
+- FIXED: No implementation defect fix; the phase is limited to an unsettled decision boundary.
+
+Behavioral qualification is separate. Established contracts and active runs are not changed.
+
+## 0.4.3 — 2026-12-03
+
+- NEW: Optional fact-first preparation in the graph root derives candidate labels from explicit facts and names the expected head-level change before drafting.
+- IMPROVED: The preparation distinguishes refutation, insufficient evidence and rule gaps without moving labels into model input or adding an evaluation stage.
+- FIXED: No defect fix; the procedure adds a narrow authoring option.
+
+Behavioral qualification is not claimed. No dependencies or datasets are bundled.
+
 ## 0.4.2 — 2026-12-03
 
 - NEW: The package carries `assets/diagram.webp`, an illustration of the graph-based authoring pipeline in its four stages, and the catalog README shows it in place of the logo. The logo files stay for the manifests.
