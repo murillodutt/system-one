@@ -19,7 +19,7 @@ Copy one per family. Do not bundle these fields with reader states.
 | Fact plan | The state of every relevant fact in baseline and contrast, fixed before writing, with only the focal factor differing |
 | Falsifier | An outcome that contradicts the hypothesis or invalidates the causal claim |
 | Scenario provenance | Why this case exists, source, allowed use and family/split |
-| Answer provenance | Decisive fact or receipt, its authority and timing, the contract criterion, and what remains uncertain; who produced the label (human, model teacher, or unknown, never presumed human) and the author and reader model identities |
+| Answer provenance | Decisive fact or receipt, its authority and timing, the contract criterion, and what remains uncertain; the proposed weight of the label, full or reduced as [decision intake](decision-intake.md) recorded the values; who produced the label (human, model teacher, or unknown, never presumed human) and the identities of the case author, the head author and the three readers |
 | Split and custody | Family ID, permitted purpose, key location and source version |
 
 Ask which layer would explain the outcome even if the model were perfect: missing information in the case, ambiguous rule, wrong reference, malformed request/response, or evaluator mapping. Require evidence before blaming the encoder, head, SDK, or threshold. Compare correct and incorrect cases matched on the relevant conditions; prevalence in both groups may rule out a feature as a sufficient explanation, not as a contributor.

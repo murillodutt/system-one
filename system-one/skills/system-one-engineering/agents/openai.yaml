@@ -3,6 +3,6 @@ interface:
   short_description: "Author and validate System 1 decision cases"
   icon_small: "./assets/logo.svg"
   brand_color: "#D5FF04"
-  default_prompt: "Use $system-one-engineering to turn an observed decision failure into a case family a teacher can label and a student can learn from. For an unsettled decision contract, use the intake before authoring. Take the shortest falsifiable path and do not rerun checks that already passed. When formulations compete, pick one with the graph pipeline; build the training lot and plan the held-out confirmation."
+  default_prompt: "Use $system-one-engineering to turn an observed decision failure into a case family a teacher can label and a student can learn from. Before any case, head or label weight is written, run the step 0 intake with the owner: what a head is, how a label weight reaches training and its full and reduced values, who the teacher is, and who writes and who reads each part with which model; the author of the cases does not write the heads. For an unsettled decision contract, the same intake settles the boundaries. Three independent readers that are not the model of either author read each label blind, and their agreement with the proposal sets its weight. Take the shortest falsifiable path and do not rerun checks that already passed. When formulations compete, pick one with the graph pipeline; build the training lot and plan the held-out confirmation."
 policy:
   allow_implicit_invocation: true

@@ -11,8 +11,26 @@ These checks keep a label or a score true. For new material all of them apply; a
 - Before trusting a reader or teacher route, read one request as it was actually sent, and its reply: the instructions and option set that arrived, the model that answered, the decoding settings and the output limit. A value set in configuration may never reach the model, and a response cache on the route returns one stored answer to every identical call. Repeat this only when the renderer, the client software or its version, or the settings change.
 - When one reader request carries several states, make every evidence identifier unique across that request, or send one state per request. If two states reuse the same identifiers, a check that a cited identifier exists in the judged state cannot detect a reader that drew its evidence from a neighboring state. Treat the number of states per request as part of the frozen reader protocol.
 - Write in the packet everything an independent author's or reader's output will be accepted or rejected on: how the material must be produced, such as by hand with no generator or wording bank; the exact name of each file, container and field, one name each with no alias; and the closed vocabulary of every declared fact. An output is never rejected under a rule its author did not receive. An output that breaks a rule the packet states is kept as a protocol failure and is never scored, ranked or offered as an alternative.
-- Freeze the reader packet and protocol. Use required qualified readers in fresh contexts without access to design, prior replies, predictions or candidate keys. Lock the independent readings before comparing them. Read or dispatch only within the approved route and scope. The same model or family authoring and reading risks shared error; independence also depends on key exposure, instructions, session, and custody.
+- Freeze the reader packet and protocol. Use required qualified readers in fresh contexts without access to design, prior replies, predictions or candidate keys. Lock the independent readings before comparing them. Read or dispatch only within the approved route and scope. No reader is the model that wrote the cases or the heads, as [weight a label by reader agreement](#weight-a-label-by-reader-agreement) states. A shared family or vendor still risks shared error, and independence also depends on key exposure, instructions, session, and custody.
 - Keep equivalence to a historical case in a different lane from blind judgment of the new state. A clearer rewrite that introduces a decisive new fact can be valuable while still failing equivalence.
+
+## Weight a label by reader agreement
+
+A label is admitted, and its weight set, by how many of three independent readers return the option the case author proposed. [Decision intake](decision-intake.md) records the value of full weight, the value of reduced weight and how the weight reaches training before any reader is called.
+
+- **The proposal.** For each case, the case author proposes the option of each decision and its weight, with the decisive fact that supports the proposal. The proposal stays in custody and reaches no reader.
+- **Three readers.** Three readers read each label independently, each in a fresh context that shows neither the proposal, nor another reader's vote, nor the case's family: no family name or identifier, and no sibling of the case. None of them is the model that wrote the cases or the model that wrote the heads, and they preferably come from three different vendors. Three readers are three different models or persons: a second context of one model is a repetition, not another reader. Each reader returns the option it chose and the fact it cites.
+- **The count.** For each label, count out of three the readers whose option is the proposed one. Agreement is counted on the option; the cited facts serve the review of a disagreement and the adjudication. A reply that is empty, cut off, refused or outside the option set is an execution failure: it stays in the denominator and it is not a vote.
+
+| Readers with the proposal | Result |
+|---|---|
+| 3 of 3 | The label is admitted with full weight. |
+| 2 of 3 | The label is admitted with reduced weight, and the case is marked for a review of the disagreement. |
+| Fewer than 2, also when the readers agree with each other on another option | The case does not enter the lot and goes to adjudication by the cited facts and the contract. |
+
+The mark on a 2 of 3 label asks for one review: the fact the dissenting reader cites, set against the proposal's decisive fact. If it shows a defect in the state, a wrong label or a rule gap, the label is reopened as the workflow states; otherwise it keeps its reduced weight. A majority of readers against the proposal does not set the label: the adjudication does, by the cited facts and the contract. A case with one label below two stays out of the lot whole. The count assigns no weight to a label that adjudication settles: such a case enters the lot only with a weight the owner recorded for it at step 0.
+
+The weight never changes the option of a label, and it never enters what the student or the teacher reads: it travels only by the route step 0 recorded, such as the weight of the example in the loss. It is one number on a hard label, not a per-option distribution. When three such readers are not available under the project's rules, no label is admitted: name the missing reader, and do not seat the model of either author.
 
 ## Before the held-out run
 

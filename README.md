@@ -2,7 +2,7 @@
 
 <img src="system-one/assets/diagram.webp" alt="Grafo System One: the authoring pipeline from a root request through graph expansion and Best-of-N selection to distillation">
 
-Independent plugin for engineering the cases that teach and test compact System 1 decision models: models that read a state and return one discrete choice per decision. It turns an observed decision failure into a design card, a case family with minimal contrasts and invariance controls, an independent label review, a training lot and a measurement plan with regression checks. Everything the skill uses is inside the package; it does not access the network or require another plugin.
+Independent plugin for engineering the cases that teach and test compact System 1 decision models: models that read a state and return one discrete choice per decision. It turns an observed decision failure into a design card, a case family with minimal contrasts and invariance controls, an independent label review, a training lot and a measurement plan with regression checks. Before anything is written, an intake interview settles who authors each part and with which model: the author of the cases, with their label proposals and weights, does not write the decision heads. Three independent readers then read each label blind, and their agreement with the proposal admits it with full or reduced weight or sends the case to adjudication. Everything the skill uses is inside the package; it does not access the network or require another plugin.
 
 Changes by version: [RELEASES.md](system-one/RELEASES.md).
 
@@ -26,6 +26,7 @@ Changes by version: [RELEASES.md](system-one/RELEASES.md).
         ├── SKILL.md
         ├── agents/openai.yaml                 Codex interface and implicit invocation
         ├── assets/logo.svg
+        ├── references/decision-intake.md      step 0: authorship and boundaries
         ├── references/case-design.md · execution-grounded-cases.md
         ├── references/qualify-authoring.md · review-and-measurement.md
         ├── references/evidence-graph.md · graph-authoring.md · case-transplant.md
@@ -87,6 +88,7 @@ The skill holds the method; each project holds its own facts. When a project use
 - the canonical decision contract and how to check its pinned version;
 - what the model reads, and therefore which contrasts it can see;
 - the answer options of each decision and how the consumer turns them into action;
+- the authorship record of the step 0 intake: who writes the heads, who writes the cases with their label proposals and weights, who the three readers and the teacher are, what a head is in the project, and how a label weight reaches training with its full and reduced values;
 - which data authors may see and which stays out of authoring and training;
 - the project's own gates for readers, training and promotion.
 
@@ -95,6 +97,7 @@ Without a profile, the skill takes labels, decisions and gates from the project'
 ## Limits
 
 - The skill does not authorize reader dispatch, external data sharing, training or promotion; those stay with the project's own rules.
+- The skill requires different authors for the heads and for the cases, and three readers that are neither author's model, and provides none of them: each is a person, or a model the project is authorized to call, preferably from another vendor.
 - The plugin installs no hooks: the auditor runs when the skill or you call it.
 - Behavior changes of the skill are qualified by blind comparisons against the previous version, not by the structural checks of `claude plugin validate`.
 
