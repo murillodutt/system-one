@@ -1,6 +1,6 @@
 {
   "name": "system-one",
-  "version": "0.4.5",
+  "version": "0.4.6",
   "description": "Design, author and validate case families, reference labels and evaluation plans for compact System 1 decision models: observed decision failures, out-of-fold error analysis, minimal pairs and controlled contrasts, label audits, blind label review and targeted improvement with regression checks. Bundles one skill and an offline split-manifest auditor.",
   "author": {
     "name": "Murillo Dutt"

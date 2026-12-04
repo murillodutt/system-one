@@ -2,6 +2,15 @@
 
 Source cycles for the `system-one` plugin and its `system-one-engineering` skill. Publication and behavioral qualification are assessed separately.
 
+## 0.4.6 — 2026-12-04
+
+- NEW: Before the held-out run, review and measurement requires five checks: confirmation families written from the contract alone by an author that has not seen the lot or its generator; a count of the held-out decisions whose combination of decisive fact states the lot shows and does not show, reported apart; a memorization baseline keyed on that same combination; unseen names, in both directions and with known mirrors, for a decisive fact that reaches the student as a name; and a dry run of the validator and the scorer with a constant prediction.
+- NEW: The packet of an independent author or reader states every condition its output is accepted or rejected on, with one exact name for each file, container and field and a closed vocabulary for declared facts. An output is not rejected under a rule its author did not receive.
+- IMPROVED: Case design defines the coverage plan as the combinations of decisive fact states the contract distinguishes, and requires a field-by-field comparison of the two states of every contrast, by script where the states are structured.
+- FIXED: A stable invariance signature no longer reads as a correct pair when both members repeat the same wrong answer, and a correct derived output no longer hides a critical error on an output that feeds it: both are reported.
+
+These rules answer failures observed in one project when frozen students met a held-out set written by another hand; they are not measured in a blind comparison, and behavioral qualification is separate.
+
 ## 0.4.5 — 2026-12-03
 
 - NEW: Graph-based case authoring forbids chance in every choice: no random draw, seed or position in a list settles a root's open choices, a variant, a winner or a held-out family, and a choice with no stated reason is recorded as unresolved.
