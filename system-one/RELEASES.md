@@ -2,6 +2,15 @@
 
 Source cycles for the `system-one` plugin and its `system-one-engineering` skill. Publication and behavioral qualification are assessed separately.
 
+## 0.4.8 — 2026-12-05
+
+- NEW: Step 0 identifies before it interviews. The agent reads the incoming context, the request and its attachments, the conversation and the project's profile, contract and records, and gives each intake question one of four states: answered, with the passage it rests on; ambiguous, when the context supports two readings or two sources disagree; absent; or poorly explained, when an answer is there but is not enough to act on. Only the last three are put to the owner, each with the reason it is asked.
+- IMPROVED: No interview is a valid result. When the context answers every question, the agent records the answers with their sources, says in one line that no interview was needed, and goes on. The answers, the roster and the separation of authors are still required before anything is written, whether the context or the owner gave them.
+- IMPROVED: An inference is not an answer. What the owner states in the request is not asked again, and what the agent infers counts as absent. Who writes or reads a part, with which model, and what the trainer does with a weight are never inferred; the agent's own row comes from what its host reports.
+- FIXED: The intake of 0.4.7 ran as an interview whenever the work would write a case, a head or a weight, asked the owner to confirm every authorship answer the agent had drafted, and did not list the request, its attachments or the conversation among its sources.
+
+The questions of the two blocks, the separation of authors and the weight rule are unchanged. This cycle changes the description, a step and a reference. Offline structural checks only; no blind comparison ran, so the behavior of 0.4.8 is not measured.
+
 ## 0.4.7 — 2026-12-04
 
 - NEW: Authorship is separated. Whoever writes the cases does not write the heads: a case, the proposed label of each of its decisions and the proposed weight of each label come from one author, and the heads from another, a person or a model, preferably from another vendor. A different model of the same vendor is a weaker separation the owner chooses knowingly, and the same model is the same author in any session. The skill grants no call to the second author: when it is not available, the agent delivers its own part and names the missing one.
